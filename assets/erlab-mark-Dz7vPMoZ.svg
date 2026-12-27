@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ERLab">
+<rect width="64" height="64" rx="14" fill="#233c80"/>
+<g transform="translate(32 32) scale(0.92) translate(-31.5 -32)">
+<path d="M6 23.5H39V40.5H6z" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M39 14L57 32 39 50 21 32z" fill="none" stroke="#233c80" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M39 14L57 32 39 50 21 32z" fill="none" stroke="#93aef2" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M20.75 23.5H38.25" fill="none" stroke="#233c80" stroke-width="8.5" stroke-linejoin="round" stroke-linecap="butt"/>
+<path d="M18.5 23.5H39V32" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M6 32V23.5H29.5" fill="none" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
